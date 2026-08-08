@@ -1,0 +1,283 @@
+{
+  "_AdSlot-D_h7d-8K.js": {
+    "file": "assets/AdSlot-D_h7d-8K.js",
+    "name": "AdSlot",
+    "imports": [
+      "_AppFooter-CjbvAeb4.js"
+    ]
+  },
+  "_AppFooter-!~{006}~.js": {
+    "file": "assets/AppFooter-xvr_O_uf.css",
+    "src": "_AppFooter-!~{006}~.js"
+  },
+  "_AppFooter-CjbvAeb4.js": {
+    "file": "assets/AppFooter-CjbvAeb4.js",
+    "name": "AppFooter",
+    "css": [
+      "assets/AppFooter-xvr_O_uf.css"
+    ],
+    "assets": [
+      "assets/Inter-Thin-DSL9z4N4.woff2",
+      "assets/Inter-Thin-bI2-xseI.woff",
+      "assets/Inter-ThinItalic-DBcH6Vgh.woff2",
+      "assets/Inter-ThinItalic-C1ciVPiS.woff",
+      "assets/Inter-ExtraLight-CVHKq-2y.woff2",
+      "assets/Inter-ExtraLight-CN5g7V_4.woff",
+      "assets/Inter-ExtraLightItalic-P0LgEjH5.woff2",
+      "assets/Inter-ExtraLightItalic-BY4I5DaH.woff",
+      "assets/Inter-Light-DnIZ4z7m.woff2",
+      "assets/Inter-Light-Dn4ZRdE7.woff",
+      "assets/Inter-LightItalic-D7CZjNld.woff2",
+      "assets/Inter-LightItalic-vflKVXfs.woff",
+      "assets/Inter-Regular-C2oJmTkV.woff2",
+      "assets/Inter-Regular-C9wQxk6G.woff",
+      "assets/Inter-Italic-hKgVlhAp.woff2",
+      "assets/Inter-Italic-D2BIdfLa.woff",
+      "assets/Inter-Medium-IZr8HYrM.woff2",
+      "assets/Inter-Medium-DosJTVus.woff",
+      "assets/Inter-MediumItalic-eHnJB7Jg.woff2",
+      "assets/Inter-MediumItalic-C-HF1KIs.woff",
+      "assets/Inter-SemiBold-1vGiIFm-.woff2",
+      "assets/Inter-SemiBold-CUDcKm_l.woff",
+      "assets/Inter-SemiBoldItalic-BCv_V4rY.woff2",
+      "assets/Inter-SemiBoldItalic-B5LLWAUA.woff",
+      "assets/Inter-Bold-qmp61_03.woff2",
+      "assets/Inter-Bold-BprB58aN.woff",
+      "assets/Inter-BoldItalic-BdQXFVxU.woff2",
+      "assets/Inter-BoldItalic-DC0sx_97.woff",
+      "assets/Inter-ExtraBold-By5SPTh4.woff2",
+      "assets/Inter-ExtraBold-DbQLrjwD.woff",
+      "assets/Inter-ExtraBoldItalic-D3vRRq6U.woff2",
+      "assets/Inter-ExtraBoldItalic-C93tVDTw.woff",
+      "assets/Inter-Black-CC-lMqXu.woff2",
+      "assets/Inter-Black-CAR6omXH.woff",
+      "assets/Inter-BlackItalic-Bghfc0zS.woff2",
+      "assets/Inter-BlackItalic-u5Veia5m.woff",
+      "assets/Inter.var-C9xDBOS3.woff2",
+      "assets/Inter-Italic.var-BGHziHgI.woff2"
+    ]
+  },
+  "_FaqAccordion--PImMeJS.js": {
+    "file": "assets/FaqAccordion--PImMeJS.js",
+    "name": "FaqAccordion",
+    "imports": [
+      "_AppFooter-CjbvAeb4.js"
+    ]
+  },
+  "_useSubscription-PMevfvDk.js": {
+    "file": "assets/useSubscription-PMevfvDk.js",
+    "name": "useSubscription",
+    "imports": [
+      "_AppFooter-CjbvAeb4.js"
+    ]
+  },
+  "node_modules/frappe-ui/src/fonts/Inter/Inter-Italic.var.woff2": {
+    "file": "assets/Inter-Italic.var-BGHziHgI.woff2",
+    "src": "node_modules/frappe-ui/src/fonts/Inter/Inter-Italic.var.woff2"
+  },
+  "node_modules/frappe-ui/src/fonts/Inter/Inter.var.woff2": {
+    "file": "assets/Inter.var-C9xDBOS3.woff2",
+    "src": "node_modules/frappe-ui/src/fonts/Inter/Inter.var.woff2"
+  },
+  "src/assets/Inter/Inter-Black.woff": {
+    "file": "assets/Inter-Black-CAR6omXH.woff",
+    "src": "src/assets/Inter/Inter-Black.woff"
+  },
+  "src/assets/Inter/Inter-Black.woff2": {
+    "file": "assets/Inter-Black-CC-lMqXu.woff2",
+    "src": "src/assets/Inter/Inter-Black.woff2"
+  },
+  "src/assets/Inter/Inter-BlackItalic.woff": {
+    "file": "assets/Inter-BlackItalic-u5Veia5m.woff",
+    "src": "src/assets/Inter/Inter-BlackItalic.woff"
+  },
+  "src/assets/Inter/Inter-BlackItalic.woff2": {
+    "file": "assets/Inter-BlackItalic-Bghfc0zS.woff2",
+    "src": "src/assets/Inter/Inter-BlackItalic.woff2"
+  },
+  "src/assets/Inter/Inter-Bold.woff": {
+    "file": "assets/Inter-Bold-BprB58aN.woff",
+    "src": "src/assets/Inter/Inter-Bold.woff"
+  },
+  "src/assets/Inter/Inter-Bold.woff2": {
+    "file": "assets/Inter-Bold-qmp61_03.woff2",
+    "src": "src/assets/Inter/Inter-Bold.woff2"
+  },
+  "src/assets/Inter/Inter-BoldItalic.woff": {
+    "file": "assets/Inter-BoldItalic-DC0sx_97.woff",
+    "src": "src/assets/Inter/Inter-BoldItalic.woff"
+  },
+  "src/assets/Inter/Inter-BoldItalic.woff2": {
+    "file": "assets/Inter-BoldItalic-BdQXFVxU.woff2",
+    "src": "src/assets/Inter/Inter-BoldItalic.woff2"
+  },
+  "src/assets/Inter/Inter-ExtraBold.woff": {
+    "file": "assets/Inter-ExtraBold-DbQLrjwD.woff",
+    "src": "src/assets/Inter/Inter-ExtraBold.woff"
+  },
+  "src/assets/Inter/Inter-ExtraBold.woff2": {
+    "file": "assets/Inter-ExtraBold-By5SPTh4.woff2",
+    "src": "src/assets/Inter/Inter-ExtraBold.woff2"
+  },
+  "src/assets/Inter/Inter-ExtraBoldItalic.woff": {
+    "file": "assets/Inter-ExtraBoldItalic-C93tVDTw.woff",
+    "src": "src/assets/Inter/Inter-ExtraBoldItalic.woff"
+  },
+  "src/assets/Inter/Inter-ExtraBoldItalic.woff2": {
+    "file": "assets/Inter-ExtraBoldItalic-D3vRRq6U.woff2",
+    "src": "src/assets/Inter/Inter-ExtraBoldItalic.woff2"
+  },
+  "src/assets/Inter/Inter-ExtraLight.woff": {
+    "file": "assets/Inter-ExtraLight-CN5g7V_4.woff",
+    "src": "src/assets/Inter/Inter-ExtraLight.woff"
+  },
+  "src/assets/Inter/Inter-ExtraLight.woff2": {
+    "file": "assets/Inter-ExtraLight-CVHKq-2y.woff2",
+    "src": "src/assets/Inter/Inter-ExtraLight.woff2"
+  },
+  "src/assets/Inter/Inter-ExtraLightItalic.woff": {
+    "file": "assets/Inter-ExtraLightItalic-BY4I5DaH.woff",
+    "src": "src/assets/Inter/Inter-ExtraLightItalic.woff"
+  },
+  "src/assets/Inter/Inter-ExtraLightItalic.woff2": {
+    "file": "assets/Inter-ExtraLightItalic-P0LgEjH5.woff2",
+    "src": "src/assets/Inter/Inter-ExtraLightItalic.woff2"
+  },
+  "src/assets/Inter/Inter-Italic.woff": {
+    "file": "assets/Inter-Italic-D2BIdfLa.woff",
+    "src": "src/assets/Inter/Inter-Italic.woff"
+  },
+  "src/assets/Inter/Inter-Italic.woff2": {
+    "file": "assets/Inter-Italic-hKgVlhAp.woff2",
+    "src": "src/assets/Inter/Inter-Italic.woff2"
+  },
+  "src/assets/Inter/Inter-Light.woff": {
+    "file": "assets/Inter-Light-Dn4ZRdE7.woff",
+    "src": "src/assets/Inter/Inter-Light.woff"
+  },
+  "src/assets/Inter/Inter-Light.woff2": {
+    "file": "assets/Inter-Light-DnIZ4z7m.woff2",
+    "src": "src/assets/Inter/Inter-Light.woff2"
+  },
+  "src/assets/Inter/Inter-LightItalic.woff": {
+    "file": "assets/Inter-LightItalic-vflKVXfs.woff",
+    "src": "src/assets/Inter/Inter-LightItalic.woff"
+  },
+  "src/assets/Inter/Inter-LightItalic.woff2": {
+    "file": "assets/Inter-LightItalic-D7CZjNld.woff2",
+    "src": "src/assets/Inter/Inter-LightItalic.woff2"
+  },
+  "src/assets/Inter/Inter-Medium.woff": {
+    "file": "assets/Inter-Medium-DosJTVus.woff",
+    "src": "src/assets/Inter/Inter-Medium.woff"
+  },
+  "src/assets/Inter/Inter-Medium.woff2": {
+    "file": "assets/Inter-Medium-IZr8HYrM.woff2",
+    "src": "src/assets/Inter/Inter-Medium.woff2"
+  },
+  "src/assets/Inter/Inter-MediumItalic.woff": {
+    "file": "assets/Inter-MediumItalic-C-HF1KIs.woff",
+    "src": "src/assets/Inter/Inter-MediumItalic.woff"
+  },
+  "src/assets/Inter/Inter-MediumItalic.woff2": {
+    "file": "assets/Inter-MediumItalic-eHnJB7Jg.woff2",
+    "src": "src/assets/Inter/Inter-MediumItalic.woff2"
+  },
+  "src/assets/Inter/Inter-Regular.woff": {
+    "file": "assets/Inter-Regular-C9wQxk6G.woff",
+    "src": "src/assets/Inter/Inter-Regular.woff"
+  },
+  "src/assets/Inter/Inter-Regular.woff2": {
+    "file": "assets/Inter-Regular-C2oJmTkV.woff2",
+    "src": "src/assets/Inter/Inter-Regular.woff2"
+  },
+  "src/assets/Inter/Inter-SemiBold.woff": {
+    "file": "assets/Inter-SemiBold-CUDcKm_l.woff",
+    "src": "src/assets/Inter/Inter-SemiBold.woff"
+  },
+  "src/assets/Inter/Inter-SemiBold.woff2": {
+    "file": "assets/Inter-SemiBold-1vGiIFm-.woff2",
+    "src": "src/assets/Inter/Inter-SemiBold.woff2"
+  },
+  "src/assets/Inter/Inter-SemiBoldItalic.woff": {
+    "file": "assets/Inter-SemiBoldItalic-B5LLWAUA.woff",
+    "src": "src/assets/Inter/Inter-SemiBoldItalic.woff"
+  },
+  "src/assets/Inter/Inter-SemiBoldItalic.woff2": {
+    "file": "assets/Inter-SemiBoldItalic-BCv_V4rY.woff2",
+    "src": "src/assets/Inter/Inter-SemiBoldItalic.woff2"
+  },
+  "src/assets/Inter/Inter-Thin.woff": {
+    "file": "assets/Inter-Thin-bI2-xseI.woff",
+    "src": "src/assets/Inter/Inter-Thin.woff"
+  },
+  "src/assets/Inter/Inter-Thin.woff2": {
+    "file": "assets/Inter-Thin-DSL9z4N4.woff2",
+    "src": "src/assets/Inter/Inter-Thin.woff2"
+  },
+  "src/assets/Inter/Inter-ThinItalic.woff": {
+    "file": "assets/Inter-ThinItalic-C1ciVPiS.woff",
+    "src": "src/assets/Inter/Inter-ThinItalic.woff"
+  },
+  "src/assets/Inter/Inter-ThinItalic.woff2": {
+    "file": "assets/Inter-ThinItalic-DBcH6Vgh.woff2",
+    "src": "src/assets/Inter/Inter-ThinItalic.woff2"
+  },
+  "src/entries/auth.js": {
+    "file": "assets/auth-DUOq6r9a.js",
+    "name": "auth",
+    "src": "src/entries/auth.js",
+    "isEntry": true,
+    "imports": [
+      "_AppFooter-CjbvAeb4.js"
+    ]
+  },
+  "src/entries/dashboard.js": {
+    "file": "assets/dashboard-C3UAF00T.js",
+    "name": "dashboard",
+    "src": "src/entries/dashboard.js",
+    "isEntry": true,
+    "imports": [
+      "_AppFooter-CjbvAeb4.js",
+      "_useSubscription-PMevfvDk.js",
+      "_AdSlot-D_h7d-8K.js"
+    ],
+    "css": [
+      "assets/dashboard-D2CxcbP6.css"
+    ]
+  },
+  "src/entries/home.js": {
+    "file": "assets/home-Ddt9fK_1.js",
+    "name": "home",
+    "src": "src/entries/home.js",
+    "isEntry": true,
+    "imports": [
+      "_AppFooter-CjbvAeb4.js",
+      "_useSubscription-PMevfvDk.js",
+      "_AdSlot-D_h7d-8K.js",
+      "_FaqAccordion--PImMeJS.js"
+    ]
+  },
+  "src/entries/pricing.js": {
+    "file": "assets/pricing-CcaVZ16x.js",
+    "name": "pricing",
+    "src": "src/entries/pricing.js",
+    "isEntry": true,
+    "imports": [
+      "_AppFooter-CjbvAeb4.js",
+      "_useSubscription-PMevfvDk.js"
+    ]
+  },
+  "src/entries/seo.js": {
+    "file": "assets/seo-ysxNWuR0.js",
+    "name": "seo",
+    "src": "src/entries/seo.js",
+    "isEntry": true,
+    "imports": [
+      "_AppFooter-CjbvAeb4.js",
+      "_useSubscription-PMevfvDk.js",
+      "_AdSlot-D_h7d-8K.js",
+      "_FaqAccordion--PImMeJS.js"
+    ]
+  }
+}

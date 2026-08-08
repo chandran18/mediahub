@@ -1,0 +1,12 @@
+{% extends "templates/web.html" %}
+{#
+  Bare shell for every MediaHub AI page: no Frappe website navbar/footer, no
+  breadcrumbs/container chrome — the mounted Vue island (see
+  mediahub_ai/utils/pages.py::render_app_page) renders the entire visible
+  page itself, matching the Nocturne design exactly.
+#}
+{% block navbar %}{% endblock %}
+{% block footer %}{% endblock %}
+{% block content %}
+{{ mount_html }}
+{% endblock %}

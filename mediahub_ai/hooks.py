@@ -57,7 +57,7 @@ app_license = "mit"
 # ----------
 
 # application home page (will override Website Settings)
-# home_page = "login"
+home_page = "index"
 
 # website user home page (by Role)
 # role_home_page = {
@@ -86,7 +86,7 @@ app_license = "mit"
 # ------------
 
 # before_install = "mediahub_ai.install.before_install"
-# after_install = "mediahub_ai.install.after_install"
+after_install = "mediahub_ai.install.after_install"
 
 # Uninstallation
 # ------------
@@ -256,3 +256,6 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+# No website_route_rules needed: every page is a plain www/ file whose path
+# already mirrors its URL (including the www/fr/* French twins).

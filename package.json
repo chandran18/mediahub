@@ -1,0 +1,16 @@
+{
+  "name": "mediahub_ai",
+  "version": "1.0.0",
+  "description": "Instagram media downloader with AI-powered repurposing",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "cd frontend && yarn install",
+    "dev": "cd frontend && yarn dev",
+    "build": "cd frontend && yarn build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
